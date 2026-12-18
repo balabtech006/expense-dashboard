@@ -10,7 +10,7 @@
   "source": {
     "provider": "gmail",
     "subject": "❗  You have done a UPI txn. Check details!",
-    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.46.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ******0669@ybl Date: 17-12-26 UPI Transaction Refe",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We’re sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.46.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ******0669@ybl Date: 17-12-26 UPI Transaction Refe",
     "messageId": "1a282f45bc16f935",
     "ref": "244700093243"
   }

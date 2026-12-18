@@ -10,7 +10,7 @@
   "source": {
     "provider": "gmail",
     "subject": "❗  You have done a UPI txn. Check details!",
-    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.80.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ******2856@ybl Date: 13-12-26 UPI Transaction Refe",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We’re sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.80.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ******2856@ybl Date: 13-12-26 UPI Transaction Refe",
     "messageId": "1a26fe8e546c1a0c",
     "ref": "671333637859"
   }
@@ -27,7 +27,7 @@
   "source": {
     "provider": "gmail",
     "subject": "❗  You have done a UPI txn. Check details!",
-    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.80.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ******5413@ybl Date: 13-12-26 UPI Transaction Refe",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We’re sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.80.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ******5413@ybl Date: 13-12-26 UPI Transaction Refe",
     "messageId": "1a26fea28fb41f23",
     "ref": "671371333288"
   }
@@ -61,7 +61,7 @@
   "source": {
     "provider": "gmail",
     "subject": "❗  You have done a UPI txn. Check details!",
-    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.70.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *********61qz@ptys Date: 13-12-26 UPI Transaction ",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We’re sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.70.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *********61qz@ptys Date: 13-12-26 UPI Transaction ",
     "messageId": "1a26ff7d6672b99e",
     "ref": "671317339848"
   }
@@ -78,7 +78,7 @@
   "source": {
     "provider": "gmail",
     "subject": "❗  You have done a UPI txn. Check details!",
-    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.525.65 has been debited from your RuPay Credit Card (ending 9381) Paid to ************2-01@jiopay Date: 13-12-26 UPI Transa",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We’re sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.525.65 has been debited from your RuPay Credit Card (ending 9381) Paid to ************2-01@jiopay Date: 13-12-26 UPI Transa",
     "messageId": "1a270078c87fdba6",
     "ref": "671329349865"
   }
@@ -95,7 +95,7 @@
   "source": {
     "provider": "gmail",
     "subject": "❗  You have done a UPI txn. Check details!",
-    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.20.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ***************0190@hdfcbank Date: 14-12-26 UPI Tr",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We’re sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.20.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ***************0190@hdfcbank Date: 14-12-26 UPI Tr",
     "messageId": "1a27350867e30be6",
     "ref": "671458891697"
   }
