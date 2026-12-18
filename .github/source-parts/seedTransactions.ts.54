@@ -1,0 +1,68 @@
+{
+  "id": "hdfc-20261217-3fdbf59f97",
+  "datetime": "2026-12-17T13:12:56+05:30",
+  "amount": 46.0,
+  "merchant": "******0669@ybl",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.46.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ******0669@ybl Date: 17-12-26 UPI Transaction Refe",
+    "messageId": "1a282f45bc16f935",
+    "ref": "244700093243"
+  }
+},
+{
+  "id": "hdfc-20261217-09a8095d13",
+  "datetime": "2026-12-17T15:20:12+05:30",
+  "amount": 106.9,
+  "merchant": "*************************8107@hdfcbank (PROTEAN EGOV TECHNOLOGIES LIMITED PAN SG 1434)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.106.90 is debited from your account ending 2851 towards VPA *************************8107@hdfcbank (PROTEAN EGOV TECHNOLOGIES LIMITED PAN SG 1434) on 17-12-26. UPI transaction reference no.: 291900109222. If you did not authorize this transaction, please r",
+    "messageId": "1a28368e192322f0",
+    "ref": "291900109222"
+  }
+},
+{
+  "id": "hdfc-20261217-995224e13f",
+  "datetime": "2026-12-17T15:33:00+05:30",
+  "amount": 106.9,
+  "merchant": "************desk@hdfcbank (UTIITSL BILLDESK)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.106.90 is debited from your account ending 2851 towards VPA ************desk@hdfcbank (UTIITSL BILLDESK) on 17-12-26. UPI transaction reference no.: 671715714666. If you did not authorize this transaction, please report it immediately at: a. When in India ",
+    "messageId": "1a2837494c9c798a",
+    "ref": "671715714666"
+  }
+},
+{
+  "id": "icici-20261217-7a36f93d67",
+  "datetime": "2026-12-17T20:16:20+05:30",
+  "amount": 1490.0,
+  "merchant": "GOOGLEPLAY",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "leisure",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 1,490.00 on Dec 17, 2026 at 08:16:20. Info: GOOGLEPLAY. The Available Credit Limit on your card is INR 28,523.52 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of all the C",
+    "messageId": "1a284789038f3c41"
+  }
+}
+]

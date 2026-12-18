@@ -1,0 +1,133 @@
+{
+  "id": "hdfc-20261209-9010962b91",
+  "datetime": "2026-12-09T16:20:09+05:30",
+  "amount": 100.0,
+  "merchant": "********aytm@hdfcbank",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.100.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ********aytm@hdfcbank Date: 09-12-26 UPI Transacti",
+    "messageId": "1a25a6ce75cbfbaf",
+    "ref": "634355019329"
+  }
+},
+{
+  "id": "hdfc-20261209-ea25c9fcd7",
+  "datetime": "2026-12-09T16:22:52+05:30",
+  "amount": 125.0,
+  "merchant": "*********ty0e@pty",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.125.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *********ty0e@pty Date: 09-12-26 UPI Transaction R",
+    "messageId": "1a25a6f5ddc75104",
+    "ref": "634311827930"
+  }
+},
+{
+  "id": "hdfc-20261210-5bae59769f",
+  "datetime": "2026-12-10T07:39:19+05:30",
+  "amount": 3966.65,
+  "merchant": "Acko General Insurance",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "emi",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 3966.65 has been debited from your HDFC Bank Credit Card ending 8946 towards ACKO COM CYBS SI on 10 Dec, 2026 at 07:39:19. To check your available balance, outstanding amount, or view recent transactions, you may use: Myca",
+    "messageId": "1a25db67e92e3c52"
+  }
+},
+{
+  "id": "hdfc-20261210-3e6e067a08",
+  "datetime": "2026-12-10T10:49:28+05:30",
+  "amount": 50.0,
+  "merchant": "***************8667@pineaxis (SUPER SARAVANA STORES TEX)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.50.00 is debited from your account ending 2851 towards VPA ***************8667@pineaxis (SUPER SARAVANA STORES TEX) on 10-12-26. UPI transaction reference no.: 671011989782. If you did not authorize this transaction, please report it immediately at: a. Whe",
+    "messageId": "1a25e64850beed23",
+    "ref": "671011989782"
+  }
+},
+{
+  "id": "icici-20261210-ec2fea4096",
+  "datetime": "2026-12-10T11:43:33+05:30",
+  "amount": 1465.0,
+  "merchant": "SARAVANA STORES TEX",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 1,465.00 on Dec 10, 2026 at 11:43:33. Info: SARAVANA STORES TEX. The Available Credit Limit on your card is INR 45,902.95 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of ",
+    "messageId": "1a25e960bc2add8c"
+  }
+},
+{
+  "id": "hdfc-20261210-b1a2cd99a1",
+  "datetime": "2026-12-10T12:11:50+05:30",
+  "amount": 200.0,
+  "merchant": "T SANTHAMANI AGENCIES",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 200.00 has been debited from your HDFC Bank Credit Card ending 8946 towards T SANTHAMANI AGENCIES on 10 Dec, 2026 at 12:11:50 . To check your available balance, outstanding amount, or view recent transactions, you may use:",
+    "messageId": "1a25eaffa7f24da0"
+  }
+},
+{
+  "id": "hdfc-20261210-164080b57d",
+  "datetime": "2026-12-10T12:18:23+05:30",
+  "amount": 50.0,
+  "merchant": "*********nos8@ptys",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.50.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *********nos8@ptys Date: 10-12-26 UPI Transaction ",
+    "messageId": "1a25eb5e2a8bd803",
+    "ref": "671015621536"
+  }
+},
+{
+  "id": "hdfc-20261210-d6b25b65ca",
+  "datetime": "2026-12-10T18:53:44+05:30",
+  "amount": 1.0,
+  "merchant": "*********35-3@okaxis (pradeepab35-3@okaxis)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.1.00 is debited from your account ending 2851 towards VPA *********35-3@okaxis (pradeepab35-3@okaxis) on 10-12-26. UPI transaction reference no.: 671051686368. If you did not authorize this transaction, please report it immediately at: a. When in India (To",
+    "messageId": "1a2601fd87a5d4ff",
+    "ref": "671051686368"
+  }
+},

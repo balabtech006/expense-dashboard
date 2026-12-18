@@ -81,5 +81,70 @@
     "ref": "132057277719",
     "messageId": "1a1886df5f01e733"
   }
-}
-]
+},
+{
+  "id": "hdfc-20261203-2f0b07b462",
+  "datetime": "2026-12-03T11:08:09+05:30",
+  "amount": 649.0,
+  "merchant": "********payu@mairtel",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "bills_utilities",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.649.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ********payu@mairtel Date: 03-12-26 UPI Transactio",
+    "messageId": "1a23a6913586f336",
+    "ref": "133681347320"
+  }
+},
+{
+  "id": "hdfc-20261203-1cad6b1b1d",
+  "datetime": "2026-12-03T13:23:04+05:30",
+  "amount": 567.7,
+  "merchant": "KM PETRO FUELS",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "petrol_fuel",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 567.70 has been debited from your HDFC Bank Credit Card ending 8946 towards KM PETRO FUELS on 03 Dec, 2026 at 13:23:04. To check your available balance, outstanding amount, or view recent transactions, you may use: Mycards",
+    "messageId": "1a23ae4aeb81862d"
+  }
+},
+{
+  "id": "icici-20261203-076d49e620",
+  "datetime": "2026-12-03T13:45:37+05:30",
+  "amount": 1848.0,
+  "merchant": "BABYHUG MB 10404",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 1,848.00 on Dec 03, 2026 at 01:45:37. Info: BABYHUG MB 10404. The Available Credit Limit on your card is INR 59,616.90 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of all",
+    "messageId": "1a23af991d042ece"
+  }
+},
+{
+  "id": "hdfc-20261203-b351b89573",
+  "datetime": "2026-12-03T14:28:32+05:30",
+  "amount": 150.0,
+  "merchant": "***********1181@pty",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.150.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ***********1181@pty Date: 03-12-26 UPI Transaction",
+    "messageId": "1a23b2088585eeeb",
+    "ref": "133690806270"
+  }
+},

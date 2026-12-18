@@ -1,0 +1,132 @@
+{
+  "id": "icici-20261203-9995154b42",
+  "datetime": "2026-12-03T21:47:22+05:30",
+  "amount": 793.0,
+  "merchant": "SARAVANA STORES TEX",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 793.00 on Dec 03, 2026 at 09:47:22. Info: SARAVANA STORES TEX. The Available Credit Limit on your card is INR 58,823.90 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of al",
+    "messageId": "1a23cb2e7de44d08"
+  }
+},
+{
+  "id": "hdfc-20261203-1f778cf562",
+  "datetime": "2026-12-03T22:46:15+05:30",
+  "amount": 160.0,
+  "merchant": "*********kofb@pty (Vishal M)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.160.00 is debited from your account ending 2851 towards VPA *********kofb@pty (Vishal M) on 03-12-26. UPI transaction reference no.: 133716267692. If you did not authorize this transaction, please report it immediately at: a. When in India (Toll free): 180",
+    "messageId": "1a23ce8321ba8038",
+    "ref": "133716267692"
+  }
+},
+{
+  "id": "icici-20261204-3b66b55304",
+  "datetime": "2026-12-04T12:30:05+05:30",
+  "amount": 3802.0,
+  "merchant": "AMAZON PAY IN E COMMERCE",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 3,802.00 on Dec 04, 2026 at 12:30:05. Info: AMAZON PAY IN E COMMERCE. The Available Credit Limit on your card is INR 55,021.90 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limit",
+    "messageId": "1a23fdb68c2ad3e5"
+  }
+},
+{
+  "id": "icici-20261204-ff3d062dec",
+  "datetime": "2026-12-04T13:49:22+05:30",
+  "amount": 749.0,
+  "merchant": "FIRSTCRY COIMBATORE KU",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 749.00 on Dec 04, 2026 at 01:49:22. Info: FIRSTCRY COIMBATORE KU. The Available Credit Limit on your card is INR 54,272.90 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of",
+    "messageId": "1a240239f026bc4e"
+  }
+},
+{
+  "id": "hdfc-20261204-ca17682e4f",
+  "datetime": "2026-12-04T14:03:24+05:30",
+  "amount": 556.0,
+  "merchant": "*********drm2@pty",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.556.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *********drm2@pty Date: 04-12-26 UPI Transaction R",
+    "messageId": "1a2402fe39baed36",
+    "ref": "133735010380"
+  }
+},
+{
+  "id": "hdfc-20261204-e5f0992218",
+  "datetime": "2026-12-04T22:46:27+05:30",
+  "amount": 300.0,
+  "merchant": "***************.bqr@kotak (KOKKARKKO BRIYANI and FAST FOOD)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "food_dining",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.300.00 is debited from your account ending 2851 towards VPA ***************.bqr@kotak (KOKKARKKO BRIYANI and FAST FOOD) on 04-12-26. UPI transaction reference no.: 133761639542. If you did not authorize this transaction, please report it immediately at: a.",
+    "messageId": "1a2420ec7b9acd9c",
+    "ref": "133761639542"
+  }
+},
+{
+  "id": "icici-20261205-ab1993d0b2",
+  "datetime": "2026-12-05T13:47:20+05:30",
+  "amount": 1002.91,
+  "merchant": "Reliance SMART",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "groceries",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 1,002.91 on Dec 05, 2026 at 01:47:20. Info: Reliance SMART. The Available Credit Limit on your card is INR 53,269.99 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of all t",
+    "messageId": "1a245479957e96cf"
+  }
+},
+{
+  "id": "hdfc-20261205-4b2646d292",
+  "datetime": "2026-12-05T15:17:35+05:30",
+  "amount": 1893.0,
+  "merchant": "***************.rzp@rxaxis (ANVESHANA)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.1893.00 is debited from your account ending 2851 towards VPA ***************.rzp@rxaxis (ANVESHANA) on 05-12-26. UPI transaction reference no.: 133784585474. If you did not authorize this transaction, please report it immediately at: a. When in India (Toll",
+    "messageId": "1a2459a2b6d80c76",
+    "ref": "133784585474"
+  }
+},

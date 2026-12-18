@@ -1,0 +1,130 @@
+{
+  "id": "hdfc-20261206-63e43c1a2e",
+  "datetime": "2026-12-06T21:54:53+05:30",
+  "amount": 40.0,
+  "merchant": "******3665@ybl",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.40.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ******3665@ybl Date: 06-12-26 UPI Transaction Refer",
+    "messageId": "1a24c2c49ed21ba8",
+    "ref": "634093786705"
+  }
+},
+{
+  "id": "manual-emi-20261207-pratheba-hdfc",
+  "datetime": "2026-12-07T09:00:00+05:30",
+  "amount": 25408.0,
+  "merchant": "Pratheba HDFC loan EMI",
+  "bank": "HDFC",
+  "paymentMethod": "emi",
+  "category": "emi",
+  "status": "posted",
+  "source": {
+    "provider": "manual",
+    "subject": "SMS-only EMI (not in mail)",
+    "snippet": "Recurring Pratheba HDFC loan EMI Rs.25408 on 7th"
+  }
+},
+{
+  "id": "hdfc-20261207-cb0075cae8",
+  "datetime": "2026-12-07T10:50:20+05:30",
+  "amount": 49.0,
+  "merchant": "*********************.rzp@rxairtel",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "bills_utilities",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.49.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *********************.rzp@rxairtel Date: 07-12-26 U",
+    "messageId": "1a24ef234a48c401",
+    "ref": "670741421626"
+  }
+},
+{
+  "id": "hdfc-20261207-516837ab2f",
+  "datetime": "2026-12-07T12:41:49+05:30",
+  "amount": 944.13,
+  "merchant": "*********************.rzp@rxairtel (Readylink Internet)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "bills_utilities",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.944.13 is debited from your account ending 2851 towards VPA *********************.rzp@rxairtel (Readylink Internet) on 07-12-26. UPI transaction reference no.: 670781525249. If you did not authorize this transaction, please report it immediately at: a. Whe",
+    "messageId": "1a24f5849b7bd4d6",
+    "ref": "670781525249"
+  }
+},
+{
+  "id": "hdfc-20261208-b37e7db131",
+  "datetime": "2026-12-08T01:21:21+05:30",
+  "amount": 137.4,
+  "merchant": "RAZ*Hostinger",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "bills_utilities",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 137.40 has been debited from your HDFC Bank Credit Card ending 8946 towards RAZ*Hostinger on 08 Dec, 2026 at 01:21:21. To check your available balance, outstanding amount, or view recent transactions, you may use: Mycards:",
+    "messageId": "1a2520fc32e9587c"
+  }
+},
+{
+  "id": "icici-20261208-62ec3f4eaf",
+  "datetime": "2026-12-08T11:40:47+05:30",
+  "amount": 1636.0,
+  "merchant": "AMAZON PAY IN E COMMERCE",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 1,636.00 on Dec 08, 2026 at 11:40:47. Info: AMAZON PAY IN E COMMERCE. The Available Credit Limit on your card is INR 51,633.99 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limit",
+    "messageId": "1a25446ca40cdd3f"
+  }
+},
+{
+  "id": "icici-20261209-38df592f65",
+  "datetime": "2026-12-09T11:53:21+05:30",
+  "amount": 4266.04,
+  "merchant": "FIRSTCRYBABY",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 4,266.04 on Dec 09, 2026 at 11:53:21. Info: FIRSTCRYBABY. The Available Credit Limit on your card is INR 47,367.95 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of all the",
+    "messageId": "1a25978a768e1eeb"
+  }
+},
+{
+  "id": "hdfc-20261209-e6113d4671",
+  "datetime": "2026-12-09T12:18:03+05:30",
+  "amount": 1260.0,
+  "merchant": "Commissionerate of Mun",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 1260.00 has been debited from your HDFC Bank Credit Card ending 8946 towards Commissionerate of Mun on 09 Dec, 2026 at 12:18:03. To check your available balance, outstanding amount, or view recent transactions, you may use",
+    "messageId": "1a2598f563a1ea75"
+  }
+},

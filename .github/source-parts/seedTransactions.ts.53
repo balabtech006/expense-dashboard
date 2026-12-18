@@ -1,0 +1,133 @@
+{
+  "id": "hdfc-20261214-0ea86a875c",
+  "datetime": "2026-12-14T14:11:36+05:30",
+  "amount": 224.04,
+  "merchant": "**************7675@pty",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.224.04 has been debited from your RuPay Credit Card (ending 9381) Paid to **************7675@pty Date: 14-12-26 UPI Transac",
+    "messageId": "1a273b70485d955f",
+    "ref": "634821710784"
+  }
+},
+{
+  "id": "hdfc-20261214-577d57aa94",
+  "datetime": "2026-12-14T14:22:41+05:30",
+  "amount": 52.0,
+  "merchant": "*********************3312@fbpe",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.52.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *********************3312@fbpe Date: 14-12-26 UPI ",
+    "messageId": "1a273c127aa5dcbc",
+    "ref": "634821302902"
+  }
+},
+{
+  "id": "hdfc-20261215-bf57da2974",
+  "datetime": "2026-12-15T02:12:40+05:30",
+  "amount": 820.89,
+  "merchant": "WWW AIRTEL IN SI (Airtel Autopay)",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "bills_utilities",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 820.89 has been debited from your HDFC Bank Credit Card ending 8946 towards WWW AIRTEL IN SI on 15 Dec, 2026 at 02:12:40 . To check your available balance, outstanding amount, or view recent transactions, you may use: Myca",
+    "messageId": "1a2764b38f020185"
+  }
+},
+{
+  "id": "icici-20261215-975c66a258",
+  "datetime": "2026-12-15T21:59:09+05:30",
+  "amount": 5310.0,
+  "merchant": "AMAZON PAY IN E COMMERCE",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 5,310.00 on Dec 15, 2026 at 09:59:09. Info: AMAZON PAY IN E COMMERCE. The Available Credit Limit on your card is INR 34,341.70 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limit",
+    "messageId": "1a27a8a3faa0d97a"
+  }
+},
+{
+  "id": "hdfc-20261216-521d3f3039",
+  "datetime": "2026-12-16T15:24:09+05:30",
+  "amount": 3127.0,
+  "merchant": "********8160@fbl (BAJRANG ENTERPRISES)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.3127.00 is debited from your account ending 2851 towards VPA ********8160@fbl (BAJRANG ENTERPRISES) on 16-12-26. UPI transaction reference no.: 635036446418. If you did not authorize this transaction, please report it immediately at: a. When in India (Toll",
+    "messageId": "1a27e4627fdc695e",
+    "ref": "635036446418"
+  }
+},
+{
+  "id": "hdfc-20261216-ae50e2c210",
+  "datetime": "2026-12-16T20:53:18+05:30",
+  "amount": 120.0,
+  "merchant": "******6512@ybl",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.120.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ******6512@ybl Date: 16-12-26 UPI Transaction Ref",
+    "messageId": "1a27f737c37456d8",
+    "ref": "259500041915"
+  }
+},
+{
+  "id": "hdfc-20261216-c4954da94b",
+  "datetime": "2026-12-16T23:14:07+05:30",
+  "amount": 159.0,
+  "merchant": "********cafe@rbl",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "food_dining",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer , Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.159.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ********cafe@rbl Date: 16-12-26 UPI Transaction R",
+    "messageId": "1a27ff469c52a024",
+    "ref": "233300053106"
+  }
+},
+{
+  "id": "icici-20261217-d5dc85ee62",
+  "datetime": "2026-12-17T13:11:50+05:30",
+  "amount": 1546.0,
+  "merchant": "NEW KEERTHI SUPER MARK",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "groceries",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 1,546.00 on Dec 17, 2026 at 01:11:50. Info: NEW KEERTHI SUPER MARK. The Available Credit Limit on your card is INR 30,013.52 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits ",
+    "messageId": "1a282f390154fa63"
+  }
+},

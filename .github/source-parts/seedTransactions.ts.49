@@ -1,0 +1,131 @@
+{
+  "id": "hdfc-20261210-e34a6b5662",
+  "datetime": "2026-12-10T18:54:55+05:30",
+  "amount": 40000.0,
+  "merchant": "*********35-3@okaxis (pradeepab35-3@okaxis)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.40000.00 is debited from your account ending 2851 towards VPA *********35-3@okaxis (pradeepab35-3@okaxis) on 10-12-26. UPI transaction reference no.: 671039762362. If you did not authorize this transaction, please report it immediately at: a. When in India",
+    "messageId": "1a26020f82e1974f",
+    "ref": "671039762362"
+  }
+},
+{
+  "id": "icici-20261210-f908d3cd5e",
+  "datetime": "2026-12-10T20:37:39+05:30",
+  "amount": 649.0,
+  "merchant": "UPI-634423267015-SWIGGY I",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "food_dining",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX0008 has been used for a transaction of INR 649.00 on Dec 10, 2026 at 08:37:39. Info: UPI-634423267015-SWIGGY I. The Available Credit Limit on your card is INR 45,253.95 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits",
+    "messageId": "1a2607f254ff226e"
+  }
+},
+{
+  "id": "hdfc-20261210-6838a08481",
+  "datetime": "2026-12-10T20:44:51+05:30",
+  "amount": 1885.0,
+  "merchant": "*************44-1@okicici (KARTHIK M)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.1885.00 is debited from your account ending 2851 towards VPA *************44-1@okicici (KARTHIK M) on 10-12-26. UPI transaction reference no.: 671023694009. If you did not authorize this transaction, please report it immediately at: a. When in India (Toll ",
+    "messageId": "1a260859cb6ebec6",
+    "ref": "671023694009"
+  }
+},
+{
+  "id": "icici-20261210-d0a56997a3",
+  "datetime": "2026-12-10T22:30:26+05:30",
+  "amount": 1950.0,
+  "merchant": "UPI-634443266193-Mobile M",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX0008 has been used for a transaction of INR 1,950.00 on Dec 10, 2026 at 10:30:26. Info: UPI-634443266193-Mobile M. The Available Credit Limit on your card is INR 43,303.95 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limi",
+    "messageId": "1a260e66d0a17338"
+  }
+},
+{
+  "id": "hdfc-20261210-3d557b7ab3",
+  "datetime": "2026-12-10T23:00:27+05:30",
+  "amount": 180.0,
+  "merchant": "*********kofb@pty (Vishal M)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.180.00 is debited from your account ending 2851 towards VPA *********kofb@pty (Vishal M) on 10-12-26. UPI transaction reference no.: 671003390276. If you did not authorize this transaction, please report it immediately at: a. When in India (Toll free): 180",
+    "messageId": "1a26101b98aed45f",
+    "ref": "671003390276"
+  }
+},
+{
+  "id": "icici-20261211-3f85c16b07",
+  "datetime": "2026-12-11T15:19:50+05:30",
+  "amount": 184.6,
+  "merchant": "GPAY UTILITIES",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "bills_utilities",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 184.60 on Dec 11, 2026 at 03:19:50. Info: GPAY UTILITIES. The Available Credit Limit on your card is INR 43,119.35 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of all the",
+    "messageId": "1a264827750c87b1"
+  }
+},
+{
+  "id": "icici-20261211-60d780aa48",
+  "datetime": "2026-12-11T15:20:28+05:30",
+  "amount": 147.3,
+  "merchant": "GPAY UTILITIES",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "bills_utilities",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 147.30 on Dec 11, 2026 at 03:20:28. Info: GPAY UTILITIES. The Available Credit Limit on your card is INR 42,972.05 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of all the",
+    "messageId": "1a264830416ee912"
+  }
+},
+{
+  "id": "icici-20261211-cbd150ba4a",
+  "datetime": "2026-12-11T15:25:15+05:30",
+  "amount": 971.0,
+  "merchant": "AMAZON PAY IN UTILITY",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "bills_utilities",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 971.00 on Dec 11, 2026 at 03:25:15. Info: AMAZON PAY IN UTILITY. The Available Credit Limit on your card is INR 42,001.05 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of ",
+    "messageId": "1a2648773cc505d4"
+  }
+},
