@@ -4861,5 +4861,55 @@ export const SEED_TRANSACTIONS: Transaction[] =
     "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 1,490.00 on Dec 17, 2026 at 08:16:20. Info: GOOGLEPLAY. The Available Credit Limit on your card is INR 28,523.52 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of all the C",
     "messageId": "1a284789038f3c41"
   }
+},
+{
+  "id": "hdfc-20261219-d603ee829f",
+  "datetime": "2026-12-19T12:51:43+05:30",
+  "amount": 106.9,
+  "merchant": "*************************8107@hdfcbank (PROTEAN EGOV TECHNOLOGIES LIMITED PAN SG 1434)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.106.90 is debited from your account ending 2851 towards VPA *************************8107@hdfcbank (PROTEAN EGOV TECHNOLOGIES LIMITED PAN SG 1434) on 19-12-26. UPI transaction reference no.: 635331471487.",
+    "messageId": "1a28d2da94bb5429",
+    "ref": "635331471487"
+  }
+},
+{
+  "id": "hdfc-20261219-2bd4dea858",
+  "datetime": "2026-12-19T20:10:27+05:30",
+  "amount": 300.0,
+  "merchant": "******4110@ybl (RAJU BAI BANJARA WO RAJENDRA SINGH)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.300.00 is debited from your account ending 2851 towards VPA ******4110@ybl (RAJU BAI BANJARA WO RAJENDRA SINGH) on 19-12-26. UPI transaction reference no.: 249000380722.",
+    "messageId": "1a28ebf5401dbc8e",
+    "ref": "249000380722"
+  }
+},
+{
+  "id": "hdfc-20261219-5768677b54",
+  "datetime": "2026-12-19T20:15:27+05:30",
+  "amount": 1624.5,
+  "merchant": "K RANGASWAMY NAIDU SON",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 1624.50 has been debited from your HDFC Bank Credit Card ending 8946 towards K RANGASWAMY NAIDU SON on 19 Dec, 2026 at 20:15:27.",
+    "messageId": "1a28ec3fdba4d130"
+  }
 }
 ]
