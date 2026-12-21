@@ -5161,7 +5161,7 @@ export const SEED_TRANSACTIONS: Transaction[] =
   "source": {
     "provider": "gmail",
     "subject": "❗  You have done a UPI txn. Check details!",
-    "snippet": "HDFC BANK --> Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.1837.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *****************line@axl Date: 20-",
+    "snippet": "HDFC BANK --> Dear Customer, Greetings from HDFC Bank! We’re sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.1837.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *****************line@axl Date: 20-",
     "messageId": "1a2945cb7c1fa0ec",
     "ref": "293600508123"
   }
