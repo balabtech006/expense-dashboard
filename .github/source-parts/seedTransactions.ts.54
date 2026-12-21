@@ -351,5 +351,137 @@
     "messageId": "1a2943d95ff9e70c",
     "ref": "253800505595"
   }
+},
+{
+  "id": "hdfc-20261220-1f88f40b72",
+  "datetime": "2026-12-20T22:20:29+05:30",
+  "amount": 1837,
+  "merchant": "*****************line@axl",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "HDFC BANK --> Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.1837.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *****************line@axl Date: 20-",
+    "messageId": "1a2945cb7c1fa0ec",
+    "ref": "293600508123"
+  }
+},
+{
+  "id": "icici-20261221-87544ab3cf",
+  "datetime": "2026-12-21T10:38:04+05:30",
+  "amount": 1804,
+  "merchant": "AMAZON PAY IN E COMMERCE",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "ICICI Bank Online Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 1,804.00 on Dec 21, 2026 at 10:38:04. Info: AMAZON PAY IN E COMMERCE. The Available Credit Limit on your card is INR 24,863.52 and Total Credit Limit is INR 3,40,000.00. The above limits are a ",
+    "messageId": "1a29700e805ed5fc"
+  }
+},
+{
+  "id": "icici-20261221-1c101816b2",
+  "datetime": "2026-12-21T10:44:48+05:30",
+  "amount": 2,
+  "merchant": "AMAZON",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "ICICI Bank Online Dear Customer, Your ICICI Bank Credit Card XX0008 has been used for a transaction of INR 2.00 on Dec 21, 2026 at 10:44:48. Info: AMAZON. The Available Credit Limit on your card is INR 24,861.52 and Total Credit Limit is INR 3,40,000.00. The above limits are a total of the limits of",
+    "messageId": "1a297064c559719a"
+  }
+},
+{
+  "id": "hdfc-20261221-af72062031",
+  "datetime": "2026-12-21T11:48:21+05:30",
+  "amount": 200,
+  "merchant": "HDFC Bank FASTag",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "petrol_fuel",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Alert: Bill payment processed successfully on BillPay Check inside for details..",
+    "snippet": "HDFC BANK Alert! Your HDFC Bank FASTag bill payment has been processed successfully via BillPay Dear Customer, Your HDFC Bank FASTag bill of Rs. 200.00 for HGANP04ED60211700170 has been processed successfully via on BillPay. Details are as follows: Biller Name: HDFC Bank FASTag Mobile Number / Vehic",
+    "messageId": "1a297405df8d9095",
+    "ref": "HGANP04ED60211700170"
+  }
+},
+{
+  "id": "hdfc-20261221-b3099d1118",
+  "datetime": "2026-12-21T11:56:09+05:30",
+  "amount": 1,
+  "merchant": "HDFC BANK FASTAG",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "petrol_fuel",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "HDFC BANK --> Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 1.00 has been debited from your HDFC Bank Credit Card ending 8946 towards HDFC BANK FASTAG on 21 Dec, 2026 at 11:56:09. To check your available balance, outstanding amount, or view recent transactions, you ma",
+    "messageId": "1a297479b1ed2011"
+  }
+},
+{
+  "id": "hdfc-20261221-8712e8cf6d",
+  "datetime": "2026-12-21T12:03:05+05:30",
+  "amount": 100,
+  "merchant": "HDFC Bank FASTag",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "petrol_fuel",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Recharge Successful! Of your HDFC Bank FASTag Wallet 190000141xxxxx",
+    "snippet": "HDFC BANK --> Dear Customer, Your HDFC Bank NETC FASTag wallet 19000014160220 has been successfully recharged for Rs.100 on 12/21/2026 at 12:03:05 PM Hrs. Reference Number for the transaction is 1797835328807875. Enable Auto-Recharge: Click here (https://apply.fastag.hdfc.bank.in/customer/login/) Ma",
+    "messageId": "1a2974ddc6f78924",
+    "ref": "1797835328807875"
+  }
+},
+{
+  "id": "hdfc-20261221-af98cf44c8",
+  "datetime": "2026-12-21T12:05:14+05:30",
+  "amount": 500,
+  "merchant": "HDFC BANK FASTAG",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "petrol_fuel",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "HDFC BANK --> Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 500.00 has been debited from your HDFC Bank Credit Card ending 8946 towards HDFC BANK FASTAG on 21 Dec, 2026 at 12:05:14. To check your available balance, outstanding amount, or view recent transactions, you ",
+    "messageId": "1a2974fe8fc4c24a"
+  }
+},
+{
+  "id": "icici-20261221-dc89af1d27",
+  "datetime": "2026-12-21T15:43:49+05:30",
+  "amount": 1699.5,
+  "merchant": "Google P",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "leisure",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "ICICI Bank Online Dear Customer, Your ICICI Bank Credit Card XX0008 has been used for a transaction of INR 1,699.50 on Dec 21, 2026 at 03:43:49. Info: UPI-329022433556-Google P. The Available Credit Limit on your card is INR 23,162.02 and Total Credit Limit is INR 3,40,000.00. The above limits are a",
+    "messageId": "1a298182848b523a",
+    "ref": "329022433556"
+  }
 }
 ]
