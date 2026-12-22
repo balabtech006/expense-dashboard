@@ -5280,5 +5280,21 @@ export const SEED_TRANSACTIONS: Transaction[] =
     "messageId": "1a298182848b523a",
     "ref": "329022433556"
   }
+},
+{
+  "id": "icici-20261222-54b94b71ff",
+  "datetime": "2026-12-22T11:38:51+05:30",
+  "amount": 931,
+  "merchant": "AMAZON",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "bills_utilities",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 931.00 on Dec 22, 2026 at 11:38:51. Info: AMAZON. The Available Credit Limit on your card is INR 22,231.02 and Total Credit Limit is INR 3,40,000.00. The above limits are a",
+    "messageId": "1a29c5e1eed12a99"
+  }
 }
 ]
