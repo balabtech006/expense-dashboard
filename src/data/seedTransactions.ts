@@ -5296,5 +5296,56 @@ export const SEED_TRANSACTIONS: Transaction[] =
     "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 931.00 on Dec 22, 2026 at 11:38:51. Info: AMAZON. The Available Credit Limit on your card is INR 22,231.02 and Total Credit Limit is INR 3,40,000.00. The above limits are a",
     "messageId": "1a29c5e1eed12a99"
   }
+},
+{
+  "id": "hdfc-20261223-d0cfd90959",
+  "datetime": "2026-12-23T12:44:05+05:30",
+  "amount": 346,
+  "merchant": "*********286a@sib (NEW KEERTHI SUPER MARKET)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "groceries",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.346.00 is debited from your account ending 2851 towards VPA *********286a@sib (NEW KEERTHI SUPER MARKET) on 23-12-26. UPI transaction reference no.: 284800782926. If you di",
+    "messageId": "1a2a1c01cebb6958",
+    "ref": "284800782926"
+  }
+},
+{
+  "id": "hdfc-20261223-c19ef788cf",
+  "datetime": "2026-12-23T12:49:00+05:30",
+  "amount": 372,
+  "merchant": "*********286a@sib (NEW KEERTHI SUPER MARKET)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "groceries",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.372.00 is debited from your account ending 2851 towards VPA *********286a@sib (NEW KEERTHI SUPER MARKET) on 23-12-26. UPI transaction reference no.: 298600785067. If you di",
+    "messageId": "1a2a1c4a9bf66532",
+    "ref": "298600785067"
+  }
+},
+{
+  "id": "hdfc-20261223-9b1f99de9e",
+  "datetime": "2026-12-23T12:56:56+05:30",
+  "amount": 980,
+  "merchant": "******2926@ybl",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.980.00 has been debited from your RuPay ",
+    "messageId": "1a2a1cbe3e877901",
+    "ref": "285800783397"
+  }
 }
 ]
