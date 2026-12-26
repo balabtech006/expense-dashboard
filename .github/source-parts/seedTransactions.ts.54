@@ -769,5 +769,105 @@
     "messageId": "1a2adf5d2c3d62a0",
     "ref": "299101080049"
   }
+},
+{
+  "id": "hdfc-20261226-3e823e6be4",
+  "datetime": "2026-12-26T07:34:39+05:30",
+  "amount": 1623.6,
+  "merchant": "THE TUDIYALUR CO OPERA",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 1623.60 has been debited from your HDFC Bank Credit Card ending 8946 towards THE TUDIYALUR CO OPERA on 26 Dec, 2026 at 07:34:39. To check your available balance, ",
+    "messageId": "1a2b01804036b92e"
+  }
+},
+{
+  "id": "hdfc-20261226-f4b59aad9e",
+  "datetime": "2026-12-26T09:17:40+05:30",
+  "amount": 395,
+  "merchant": "******9813@ybl",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.395.00 has been debited from your RuPay Credit Card (ending 9381",
+    "messageId": "1a2b07632b7a6da5",
+    "ref": "296601100445"
+  }
+},
+{
+  "id": "hdfc-20261226-257fcb0955",
+  "datetime": "2026-12-26T11:15:30+05:30",
+  "amount": 85,
+  "merchant": "*********y9yz@pty",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.85.00 has been debited from your RuPay Credit Card (ending 9381)",
+    "messageId": "1a2b0e217261e0ea",
+    "ref": "289701113886"
+  }
+},
+{
+  "id": "hdfc-20261226-1dd9189ef9",
+  "datetime": "2026-12-26T17:05:24+05:30",
+  "amount": 110,
+  "merchant": "***************2121@hdfcbank",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.110.00 has been debited from your RuPay Credit Card (ending 9381",
+    "messageId": "1a2b22270cb7c72a",
+    "ref": "210201157446"
+  }
+},
+{
+  "id": "hdfc-20261226-70758fadaa",
+  "datetime": "2026-12-26T18:21:58+05:30",
+  "amount": 105,
+  "merchant": "*********74vx@pty",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.105.00 has been debited from your RuPay Credit Card (ending 9381",
+    "messageId": "1a2b26890a207660",
+    "ref": "298201171163"
+  }
+},
+{
+  "id": "icici-20261226-3892367bef",
+  "datetime": "2026-12-26T21:08:36+05:30",
+  "amount": 800,
+  "merchant": "THE GRUB HOUSE",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "food_dining",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 800.00 on Dec 26, 2026 at 09:08:36. Info: THE GRUB HOUSE. The Available Credit Limit on your card is INR 18,791.17 and Total Credit Limit is INR 3,40,0",
+    "messageId": "1a2b3016c829b4c4"
+  }
 }
 ]
