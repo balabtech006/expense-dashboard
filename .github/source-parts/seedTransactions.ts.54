@@ -1107,5 +1107,21 @@
     "messageId": "1a2b834b752e32f4",
     "ref": "279201306831"
   }
+},
+{
+  "id": "icici-20261228-167671ef7c",
+  "datetime": "2026-12-28T11:17:28+05:30",
+  "amount": 5115,
+  "merchant": "AMAZON PAY IN GROCERY",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "groceries",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 5115.00 on Dec 28, 2026 at 11:17:28. Info: AMAZON PAY IN GROCERY. The Available Credit Limit on your card is INR 13,676.17 and Total Credit Limit is INR 3,40,000.00.",
+    "messageId": "1a2bb311fa0792f3"
+  }
 }
 ]
