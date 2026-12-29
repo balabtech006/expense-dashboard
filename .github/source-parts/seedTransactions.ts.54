@@ -1123,5 +1123,38 @@
     "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 5115.00 on Dec 28, 2026 at 11:17:28. Info: AMAZON PAY IN GROCERY. The Available Credit Limit on your card is INR 13,676.17 and Total Credit Limit is INR 3,40,000.00.",
     "messageId": "1a2bb311fa0792f3"
   }
+},
+{
+  "id": "hdfc-20261228-9cf6c83fc3",
+  "datetime": "2026-12-28T22:49:02+05:30",
+  "amount": 5900,
+  "merchant": "*********oans@ybl (RAZORPAY)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "emi",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! Rs.5900.00 is debited from your account ending 2851 towards VPA *********oans@ybl (RAZORPAY) on 28-12-26. UPI transaction reference no.: 636273659526.",
+    "messageId": "1a2bda9c14865175",
+    "ref": "636273659526"
+  }
+},
+{
+  "id": "icici-20261229-a2f7b26367",
+  "datetime": "2026-12-29T12:40:32+05:30",
+  "amount": 3777.33,
+  "merchant": "AMAZON PAY IN E COMMERCE",
+  "bank": "ICICI",
+  "paymentMethod": "credit_card",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "Transaction alert for your ICICI Bank Credit Card",
+    "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 3,777.33 on Dec 29, 2026 at 12:40:32. Info: AMAZON PAY IN E COMMERCE.",
+    "messageId": "1a2c0a3739fe2181"
+  }
 }
 ]
