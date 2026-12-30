@@ -1156,5 +1156,73 @@
     "snippet": "Dear Customer, Your ICICI Bank Credit Card XX8004 has been used for a transaction of INR 3,777.33 on Dec 29, 2026 at 12:40:32. Info: AMAZON PAY IN E COMMERCE.",
     "messageId": "1a2c0a3739fe2181"
   }
+},
+{
+  "id": "hdfc-20261230-73baf7f60b",
+  "datetime": "2026-12-30T18:27:44+05:30",
+  "amount": 97511,
+  "merchant": "******************.rzp@axisbank (D A R JEWELLERY)",
+  "bank": "HDFC",
+  "paymentMethod": "upi",
+  "category": "shopping",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "HDFC BANK --> Dear Customer, Greetings from HDFC Bank! Rs.97511.00 is debited from your account ending 2851 towards VPA ******************.rzp@axisbank (D A R JEWELLERY) on 30-12-26. UPI transaction reference no.: 299101618441. If you did not authorize this transaction, please re",
+    "messageId": "1a2c7073baf7f60b",
+    "ref": "299101618441"
+  }
+},
+{
+  "id": "hdfc-20261230-8e23e7bcd2",
+  "datetime": "2026-12-30T19:39:28+05:30",
+  "amount": 150,
+  "merchant": "************0449@okbizaxis",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "HDFC BANK --> Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.150.00 has been debited from your RuPay Credit Card (ending 9381) Paid to ************0449",
+    "messageId": "1a2c748e23e7bcd2",
+    "ref": "214101633478"
+  }
+},
+{
+  "id": "hdfc-20261230-93935d7659",
+  "datetime": "2026-12-30T20:32:15+05:30",
+  "amount": 300,
+  "merchant": "*********k96u@pty",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "HDFC BANK --> Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.300.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *********k96u@pt",
+    "messageId": "1a2c7793935d7659",
+    "ref": "253801638330"
+  }
+},
+{
+  "id": "hdfc-20261230-6ccc8dc10f",
+  "datetime": "2026-12-30T21:39:30+05:30",
+  "amount": 2453.85,
+  "merchant": "************1-01@jiopay",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "HDFC BANK --> Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.2453.85 has been debited from your RuPay Credit Card (ending 9381) Paid to ************1-0",
+    "messageId": "1a2c7b6ccc8dc10f",
+    "ref": "236001646101"
+  }
 }
 ]
