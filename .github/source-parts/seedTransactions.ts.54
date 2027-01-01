@@ -1325,5 +1325,55 @@
     "messageId": "1a2cbc1c6b5bd3cb",
     "ref": "203701721522"
   }
+},
+{
+  "id": "hdfc-20270101-09ef6d5931ac",
+  "datetime": "2027-01-01T15:09:49+05:30",
+  "amount": 542.7,
+  "merchant": "KM PETRO FUELS",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "petrol_fuel",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "A payment was made using your Credit Card",
+    "snippet": "Dear Customer, Greetings from HDFC Bank. We would like to inform you that Rs. 542.70 has been debited from your HDFC Bank Credit Card ending 8946 towards KM PETRO FUELS on 01 Jan, 2027 at 15:09:49.",
+    "messageId": "1a2d09ef6d5931ac"
+  }
+},
+{
+  "id": "hdfc-20270101-62a478ca33",
+  "datetime": "2027-01-01T15:35:22+05:30",
+  "amount": 80,
+  "merchant": "*********knqe@pty",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.80.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *********knqe@pty Date: 01-01-27",
+    "messageId": "1a2d0b62a478ca33",
+    "ref": "397001851576"
+  }
+},
+{
+  "id": "hdfc-20270101-9895ee1ca9",
+  "datetime": "2027-01-01T22:03:32+05:30",
+  "amount": 160,
+  "merchant": "*********n9ex@ptys",
+  "bank": "HDFC",
+  "paymentMethod": "credit_card",
+  "category": "other",
+  "status": "posted",
+  "source": {
+    "provider": "gmail",
+    "subject": "❗  You have done a UPI txn. Check details!",
+    "snippet": "Dear Customer, Greetings from HDFC Bank! We're sharing this alert to help you quickly check a recent UPI transaction made using your RuPay Credit Card. Transaction Details: Rs.160.00 has been debited from your RuPay Credit Card (ending 9381) Paid to *********n9ex@ptys Date: 01-01-27",
+    "messageId": "1a2d219895ee1ca9",
+    "ref": "387001916986"
+  }
 }
 ]
